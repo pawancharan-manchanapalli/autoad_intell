@@ -1,0 +1,36 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+credentials.json
+secrets.json
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Generated datasets
+*.csv
+*.parquet
+*.jsonl
+Raw/**/*.json
+raw/**/*.json
+
+# Logs
+logs/
+*.log
+
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/

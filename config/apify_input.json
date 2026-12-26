@@ -1,0 +1,18 @@
+{
+    "activeStatus": "active",
+    "advertisers": [
+        "https://www.facebook.com/BMWDeutschland/"
+    ],
+    "country": "Germany",
+    "enrichStores": false,
+    "exactPhrase": false,
+    "includeAboutPage": false,
+    "includeAdDetails": false,
+    "includeTotalActiveAds": false,
+    "maxAdsPerQuery": 25,
+    "onlyNewAds": true,
+    "onlyTotal": false,
+    "proxyConfiguration": {
+        "useApifyProxy": true
+    }
+}
