@@ -9,6 +9,8 @@
 
 ## Project Overview
 
+[▶ Watch the AutoAd Intelligence Project Demo](./DEMO_1.mov)
+
 AutoAd Intelligence is an end-to-end cloud-based data engineering project designed to automate the collection, processing and analysis of automotive advertising data.
 
 The project focuses on BMW advertisements in the German market, using publicly available advertising data from the Meta Ads Library.
